@@ -6,4 +6,4 @@ If you want to know how to develop plugins, please see <https://github.com/zaaac
 
 ## Plugin List
 
-* [devdocs](https://github.com/zaaack/elaunch-plugin-devdocs)
+* [devdocs](https://github.com/zaaack/elaunch-plugin-devdocs): search api documents on [devdocs.io](https://devdocs.io)
