@@ -2,7 +2,7 @@
 
 Plugin for ELaunch is a simple npm package, but exports an object with specific methods below
 
-This is useful is you need to watch something like clipboard. Parameters see [init](#init) below.
+This is useful is you need to watch something like clipboard. Parameters see [init](#init-optional) below.
 
 ## init() [optional]
 ### init(pluginConfig, globalConfig, context)
